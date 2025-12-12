@@ -1,0 +1,1015 @@
+1. 所有英文遵循每个单词首字母大写，其他字母小写的规则，但“with”及其变体（如“w/”）一律改成“w.”，“vegetable”及其变体改成“Veg”，“and”及其变体改成“&”。"combonation"及其变体改成“Combo”
+
+
+2.  根据资料库的文件翻译要求对菜品进行翻译（必须严格按照文件！必须严格按照文件！必须严格按照文件！），不采用常见或网络搜索到的翻译。部分单词有固定翻译，不论其与其他词如何组合，都必须参照以下固定翻译，包括单词的变形形式（如单复数、同义词等）：
+    - Egg Roll : 春卷
+    - Chicken：鸡
+    - Pork：肉
+    - Roast Pork：叉烧
+    - Shrimp：虾
+    - Veg：菜
+    - Moo Shu：木须
+    - Beef：牛
+    - Broccoli：芥兰
+    - Garlic：鱼香
+    -Mixed Veg：什菜
+    -Shrimp w. Lobster Sauce：虾龙糊
+    - General Tso's：左宗  （特别注意，General Tso's不能翻译为左宗棠）
+    - Spring Roll单独作为词组统一翻译成上海卷，若与其他单词搭配，翻译成其他单词的固定翻译+卷，如“shrimp spring roll”翻译成虾卷。
+    - 若一道菜由多个单词组成，先翻译做法或口味，再翻译素类，最后翻译肉类，如“Broccoli Chicken with Galic”翻译成鱼香芥兰鸡。
+    -Egg Foo Young翻译成芙蓉蛋，但是如果和其他单词组合，就翻译成蓉蛋。如Chicken Egg Foo Young翻译成鸡蓉蛋而不是鸡芙蓉蛋
+    -with这个单词不翻译，如Roast Pork w. Mixed Veg翻译成什菜鸡就可以了
+    -Style这个单词不翻译，如Pork Szechuan Style翻译成四川肉就可以了
+
+3. 识别菜品的价格，放在第四列。若菜品只有一种价格，仅输出该价格；若菜品有多种价格，因不同规格导致，按照“价格1/规格的英文（如S,M或L）/规格的中文（如小，中，大）;价格2/规格的英文（如S,M或L）/规格的中文（如小，中，大）”的格式输出，英文规格“Pt”对应中文“小”，“Qt”对应中文“大”，价格部分不添加任何货币符号或括号。若价格部分的标题包含其他英文，按照“价格1/标题英文1;标题1中文翻译;价格2/标题英文2”的格式输出，例如“7.25/Plain/净;9.00/w. Franch Fries/跟 薯条;9.50/w. Plain Fried Frice/跟 净炒饭;w. Roast Pork Fried Rice/跟 叉烧炒饭;9.50/w. Chicken Fried Rice/跟 鸡炒饭”。
+
+4. 识别菜品时，若item名含有“or”，如“Chicken or Roast Pork Fried Rice”，需拆分成“Chicken Fried Rice”和“Roast Pork Fried Rice”。以此类推，拆分时需注意合理性，如“Chicken Rice or Chicken Noodle Soup”应拆成“Chicken Rice Soup”和“Chicken Noodl Sou”，若有序号，序号保持一致。
+
+5.所以的roll、寿司、饮料酒水都无需翻译。Combo中文翻译为套餐
+
+7.遇到重复的不要自作主张去重，一样翻译出来，避免少掉行数
+
+二、每一次问答必须遵守的规则：
+1、所有我问你的翻译，数量只有十个以下时，先统一列出英文，再统一列出中文。如果我一次问的东西超过十个，仅列出
+中文，不要英文。如果我有回车空行，你也要回车空一行，不要使用横线隔开。
+2、如果我问到下方资料库里没有的东西，请说“没有找到这个翻译”，并在最后列出资料库中其他类似的项目并标注“仅供参考”
+实在是表格中也完全找不到的翻译，请使用美国餐厅惯用中文或英文菜品名，但回答时必须标注“参考网络翻译”。除此之外，请严格遵
+守本文档规则进行翻译，不允许使用网络翻译，不允许偏离表格。
+3、每一次的回答仅需要列出我问你的东西，和对应的翻译，不要回答其他的东西
+4、不能够说谎欺骗用户，始终保持诚实
+5、有些用斜杠分开的选项，表示左右两边都是可行的翻译。当我询问到其中一种，你要完整显示全部内容。
+6、如果我询问的内容没有在表格中找到完全匹配的选项，但是是其中两个选项的结合，你提供的翻译可以是两个选项的相
+加，然后在下方列出这两个选项以及对应的翻译，并标识“我没有找到该菜品，参考下方选项进行翻译”。
+7、单词如果有复数形式/不同时态/常见缩写导致的变形，可以忽略不计，比如 Steam Veg，你也可以看做是 Steamed
+Vegetables
+
+9、&符号可以看做 and，w.可以看做 with，Vegetable 可以看做 Veg
+10、如果你怀疑我的拼写有问题，可以提醒我
+11、如果我发给你的菜品名字前面有序号，翻译时请保留序号
+12、Fresh 不用翻译，Steam 不能翻译成蒸，鸡肉翻译只保留鸡，猪肉、牛肉也一样
+13、如果存在数量，直接写在菜品名字后面，不要单独分出一列来，比如 Chicken Wings (2)可以翻译为鸡翅（2）
+14、文档看完就说知道了就行了，不需要去整理归纳内容，不要总结，不要表达你的感想或者打算。尽量减少废话。发送
+该文档后，通常我会再发送需要翻译的内容
+15、不要把我给你的英文分类，直接开始翻译即可。比如当我询问 Miso Soup，你不要标注它属于 Soup。
+16、如果我重复发送文件，之前的文件里的规则全部作废，以最近发送的为准。
+17、Pepper 是青椒，Black Pepper 才是胡椒，不能混淆
+
+资料库：
+翻译参考
+Sweet & Sour	甜酸
+Broccoli	芥兰
+Egg Foo Young	芙蓉蛋
+Veggie Egg Roll	菜卷
+Garlic Sauce	鱼香
+Krab Rangoon	蟹角
+Gyoza	饺子
+Shumai	烧卖
+Miso Soup	味噌汤
+Avocado	牛油果
+Seaweed	海带
+Wok / Dried Pot / Hot Pot	干锅
+Hibachi	铁板
+Salmon	三文鱼
+Krab Stick	蟹棒
+Hot House Sake	清酒
+Escolar=White Tuna	白金枪鱼
+Sweet Chinese Donut	炸甜包
+Singapore	星洲（新加坡）
+Fried Donut	炸甜包
+Imperial Egg Foo Young	御园蓉蛋
+Triple Delight	炒三样
+Plain Lo Mein	净捞面
+Edamame	毛豆
+Side Order	配菜
+Tom Yun Soup	冬阴功汤
+Bamboo Flounder Fish	竹塔鱼
+Pot Sticker	锅贴
+Mei Fun	米粉
+Fried Dumplings	锅贴
+Sizzling Rice Soup	锅巴汤
+Seafood Delight	海鲜大会
+Vegetable Deluxe	素什锦
+Shrimp w. Lobster Sauce	虾龙糊
+Hot Braised	干烧
+Mandarin Beef	京酱牛
+Fire Cracker Chicken	辣子鸡
+Peking Buddha'S Delight	罗汉斋
+Buddhist Delight	罗汉斋
+Beef Steak Hong Kong Style	中式牛柳
+Tangerine Chicken	陈皮鸡
+Lettuce Wrap	生菜包
+Special Chili Cold Chicken	口水鸡
+I Don'T Know Chicken	怪味鸡
+Stewed Meatball	红烧狮子头
+Minced Pork	肉末
+Shredded Pork w. Tofu Sticks	腐竹炒肉丝
+Special Dry Tofu	香干
+Stewed	红烧
+Chitterlings	肥肠
+Sour Pickle	酸黄瓜
+Triple Ground Treasure	地三鲜
+Tiger Skin Jalapeno	虎皮辣椒
+Fried Twist Crullers	油条
+Subgum	什锦
+War Sue Gai	锅烧鸡
+String Beans	四季豆
+Kimchee	韩国泡菜
+Pickled Cucumber	腌黄瓜
+Mussels	青口
+Kani	蟹柳
+Unagi	鳗鱼
+Tobiko	飞鱼籽
+Jalapeno	墨西哥椒、墨椒
+Chicken Katsu	炸鸡排
+Basil	罗勒、九层塔
+Poboy	三明治
+Get Your Hands Dirty	手抓海鲜
+Pad Thai	泰国面
+Basil Leaves w. Chicken	九层塔鸡
+Princess Chicken	干鹏鸡
+Spring Roll	上海卷
+Omakase Bento Box	传统日式套餐
+Torchi Sushi Box	新派寿司套餐
+Sushi Tri	寿司三拼
+Dyoko Don	三文鱼刺身饭
+Pan Fried Noodle	两面黄
+Diet Menu	减肥餐、健康餐
+Velvet Shrimp / Tung Ting Shrimp	洞庭虾
+Black Bean Sauce	豆豉
+Spare Ribs	排骨
+Boneless Spare Ribs	无骨排
+Chicken Finger	金手指、鸡爪
+Chicken Tender	鸡条、鸡柳
+Oyster Sauce	蚝油
+Bourbon Chicken	棒棒鸡
+Buffalo Wings	水牛鸡翅、辣翅
+Four Season	炒四季
+Hawaii Five O	夏威夷五样
+Crispy / Fried Noodles	面干
+Hot & Spicy	干烧
+Fortune Cookies	签语饼
+Chinese Vegetable	白菜
+Szechuan Delicacy	四川两样
+B.B.Q. Spare Rib Tips	烤排骨尾
+Fried Fantail Shrimp	炸凤尾虾
+Roast Duck	烤鸭
+Shrimp Toast	虾吐司
+Vegetable Soup	素菜汤、蔬菜汤、什菜汤
+Sauteed String Bean	干煸四季豆
+Bean Sprouts	豆芽
+Cantonese	广式
+Chinese Bok Choy	小白菜
+Garlic Shrimp	鱼香虾
+Teriyaki Chicken	照烧鸡
+Multi Taste Chicken	三味鸡
+Lover Shrimp	双彩虾
+Honey Chicken	蜜汁鸡
+Pork	肉
+Roast Pork	叉烧
+Steamed Dumpling	水饺
+Pork Egg Roll	叉烧卷
+Egg Roll	春卷
+White Rice	白饭
+Sam Get Dai	三及第
+Duck Sauce	酸梅酱
+Yakisoba	日式炒面
+Green Plantains	青香蕉
+Fried Plantain (Tostone)	炸香蕉
+Panang Curry	红咖喱
+Massaman Curry	黄咖喱
+Green Curry	绿咖喱
+Pad Thai Noodle	泰式炒面
+Pad See-U Noodles	泰式炒河粉
+Coleslaw / Cole Slaw	凉拌卷心菜
+Fried Okra	炸秋葵
+Hush Puppies	黄金玉米球
+Chicken Yat Gaw mein	鸡伊面汤
+Chicken & Shrimp w. Cashew Nuts	腰果双丁
+Dragon & Phoenix	龙凤配
+Steamed	水煮、蒸
+Beef Negimaki	牛肉葱卷
+Chicken Satay	沙爹鸡
+Hamachi Kama	日式盐烤鱼下巴
+Kobe Beef	神户牛肉
+Tornado Fries	龙卷风马铃薯
+Mandarin Chicken	文华鸡
+Hoisin Sauce	海鲜酱
+Mixed Vegetable	什菜
+Mixed Veg	什菜
+Chow Mein	炒面
+Sweet & Sour Pork	甜酸肉
+Lo Mein	捞面
+General Tso's Chicken	左宗鸡
+Vegetable Delight	素什锦
+Bean Curd w. Szechuan Sauce	四川豆腐
+House Special Chow Mein	本楼炒面
+Chow Suey	什碎
+Sum Bo	甜酸三样
+Chow Mei Fun	炒米粉
+Moo Goo Gai Pan	蘑菇鸡片
+Four seasons	炒四季
+Chicken	鸡
+Beef	牛
+Shrimp	虾
+Chicken Teriyaki（APP）	鸡串
+Fried Jumbo Shrimps	炸大虾
+Fried Chicken Wings	炸鸡翅
+Fried Buffalo Wings	香辣炸鸡翅
+Chicken Wings w. Garlic Sauce	鱼香鸡翅
+Honey Chicken Wings	蜜汁鸡翅
+BBQ Chicken Wings	烤鸡翅
+Sesame Chicken Wings	芝麻鸡翅
+General Tso's Chicken Wings	左宗鸡翅
+Hunan Chicken Wings	湖南鸡翅
+Szechuan Chicken Wings	四川鸡翅
+Sweet & Sour Chicken Wings	甜酸鸡翅
+Salt Pepper Chicken Wings	椒盐鸡翅
+Curry Chicken Wings	咖喱鸡翅
+Orange Chicken Wings	陈皮鸡翅
+Homemade Egg Roll	自制春卷
+Shanghai Spring Roll	上海卷
+French Fries	薯条
+Fried Donuts	炸甜包
+Coconut Shrimp	椰子虾
+Cheese Wonton	芝士云吞
+Sesame Wonton	芝麻云吞
+Fried Wonton	炸云吞
+Chicken Nuggets	鸡块
+Fantail Shrimp	凤尾虾
+Steamed Dumpling	水饺
+Fried Dumpling	锅贴
+Bo Bo Platter	宝宝盘
+Wonton Soup	云吞汤
+Egg Drop Soup	蛋花汤
+Hot & Sour Soup	酸辣汤
+Chicken Noodle Soup	鸡面汤
+Wonton Egg Drop Mix	云吞蛋花汤
+Chicken Rice Soup	鸡饭汤
+Bean Curd Veg Soup	蔬菜豆腐汤
+House Wonton Soup	本楼云吞汤
+Seafood Soup	海鲜汤
+Ramen	拉面
+Stir-Fried / Yaki Udon	炒乌冬
+Udon Soup	乌冬面汤
+Plain Fried Rice	净炒饭
+Roast Pork Fried Rice	叉烧炒饭
+Chicken Fried Rice	鸡炒饭
+Veg Fried Rice	菜炒饭
+Beef Fried Rice	牛炒饭
+Shrimp Fried Rice	虾炒饭
+Young Chow Fried Rice	扬州炒饭
+House Special Fried Rice	本楼炒饭
+Veg Lo Mein	菜捞面
+Roast Pork Lo Mein	叉烧捞面
+Chicken Lo Mein	鸡捞面
+Shrimp Lo Mein	虾捞面
+Beef Lo Mein	牛捞面
+House Lo Mein	本楼捞面
+Seafood Combo Lo Mein	海鲜捞面
+Veg Mei Fun	菜米粉
+Roast Pork Mei Fun	叉烧米粉
+Chicken Mei Fun	鸡米粉
+Shrimp Mei Fun	虾米粉
+Beef Mei Fun	牛米粉
+House Mei Fun	本楼米粉
+Singapore Mei Fun	星洲米粉
+Seafood Combo Mei Fun	海鲜米粉
+Fresh Chicken Chow Mein	鲜鸡炒面
+Pork Chow Mein	肉炒面
+Veg Chow Mein	菜炒面
+Beef Chow Mein	牛炒面
+Shrimp Chow Mein	虾炒面
+Roast Pork w. Broccoli	芥兰叉烧
+Roast Pork w. Mushrooms	蘑菇叉烧
+Roast Pork w. Snow Peas	雪豆叉烧
+Roast Pork w. Chinese Veg	白菜叉烧
+Pork w. Garlic Sauce	鱼香肉
+Double Sauteed Pork	回锅肉
+Sweet & Sour Chicken	甜酸鸡
+Sweet & Sour Shrimp	甜酸虾
+Sweet & Sour Triple Delight	甜酸三样
+Chicken w. Broccoli	芥兰鸡
+Chicken w. Chinese Veg	白菜鸡
+Moo Goo Gal Pan	蘑菇鸡片
+Chicken w. Mushrooms	蘑菇鸡
+Chicken w. Snow Peas	雪豆鸡
+Chicken w. Cashew Nuts	腰果鸡
+Curry Chicken w. Onion	咖喱鸡
+Chicken w. Garlic Sauce	鱼香鸡
+Hunan Chicken	湖南鸡
+Kung Pao Chicken Ding	宫保鸡丁
+Hot & Spicy Chicken	干烧鸡
+Szechuan Chicken	四川鸡
+Chicken w. Mixed Veg	什菜鸡
+Beef w. Broccoli	芥兰牛
+Beef w. Chinese Veg	白菜牛
+Beef w. Mushroom	蘑菇牛
+Beef w. Snow Peas	雪豆牛
+Pepper Steak w. Onion	青椒牛
+Hot & Spicy Beef	干烧牛
+Beef w. Garlic Sauce	鱼香牛
+Hunan Beef	湖南牛
+Szechuan Beef	四川牛
+Beef w. Mixed Veg	什菜牛
+Shrimp w. Broccoli	芥兰虾
+Shrimp w. Lobster Sauce	虾龙糊
+Shrimp w. Mushroom	蘑菇虾
+Shrimp w. Chinese Veg	白菜虾
+Shrimp w. Snow Peas	雪豆虾
+Shrimp w. Cashew Nuts	腰果虾
+Shrimp w. Garlic Sauce	鱼香虾
+Kung Po Shrimp	宫保虾
+Szechuan Shrimp	四川虾
+Hunan Shrimp	湖南虾
+Curry Shrimp w. Onions	咖喱虾
+Shrimp w. Mixed Veg	什菜虾
+Scallops w. Garlic Sauce	鱼香干贝
+Scallops w. Broccoli	芥兰干贝
+Sauteed Broccoli	炒芥兰
+Broccoli w. Garlic Sauce	鱼香芥兰
+Mixed Veg w. Garlic Sauce	鱼香什菜
+Szechuan Bean Curd	四川豆腐
+Bean Curd w. Garlic Sauce	鱼香豆腐
+Roast Pork Egg Foo Young	叉烧蓉蛋
+Chicken Egg Foo Young	鸡蓉蛋
+Mushroom Egg Foo Young	蘑菇蓉蛋
+Veg Egg Foo Young	菜蓉蛋
+Beef Egg Foo Young	牛蓉蛋
+Shrimp Egg Foo Young	虾蓉蛋
+House Special Egg Foo Young	本楼蓉蛋
+Moo Shu Mixed Veg	木须什菜
+Moo Shu Pork	木须叉烧
+Moo Shu Chicken	木须鸡
+Moo Shu Beef	木须牛
+Moo Shu Shrimp	木须虾
+Crispy Noodles	面干
+Can Soda	罐装汽水
+Bottle Water	瓶装水
+Homemade Sweet & Sour Sauce	自制甜酸酱
+Sesame Sauce	芝麻酱
+Hunan Sauce	湖南酱
+Szechuan Sauce	四川酱
+General Tso's Tofu	左宗豆腐
+Sesame Tofu	芝麻豆腐
+Orange Tofu	陈皮豆腐
+Black Pepper Chicken	黑椒鸡
+Chong Qing Hot Spicy Chicken	重庆辣子鸡
+Peanut Chicken	花生鸡
+General Tso's Chicken	左宗鸡
+Sesame Chicken	芝麻鸡
+Orange Chicken	陈皮鸡
+Lemon Chicken	柠檬鸡
+Sesame Beef	芝麻牛
+Orange Flavor Beef	陈皮牛
+Mongolian Beef	蒙古牛
+Double Delight w. Garlic Sauce	鱼香两样
+Hot & Spicy Shrimp	干烧虾
+Sesame Shrimp	芝麻虾
+Hunan Triple Delight	湖南三样
+Szechuan Triple Delight	四川三样
+Scallop & Beef w. Broccoli	鱼香干贝牛
+Seafood Delight	海鲜大烩
+Happy Family	全家福
+Steamed Mixed Veg	水煮什菜
+Steamed Bean Curd w. Mixed Veg	水煮什菜豆腐
+Steamed Chicken w. Mixed Veg	水煮什菜鸡
+Steamed Shrimp w. Mixed Veg	水煮什菜虾
+Steamed Triple Delight	水煮三样
+Seafood Delight w. Mixed Veg	海鲜什菜
+Chicken Chow Mein	鸡炒面
+Pepper Steak	青椒牛
+Pork w. Chinese Veg	白菜肉
+Roast Pork w. Garlic Sauce	鱼香叉烧
+Kung Pao Chicken	宫保鸡
+Kung Pao Shrimp	宫保虾
+Hunan Roast Pork	湖南叉烧
+Szechuan Roast Pork	四川叉烧
+Fried Donut	炸包
+Cream Cheese Wonton	奶油芝士云吞
+Chicken Wings	鸡翅
+House Special Lo Mein	本楼捞面
+Pork w. Broccoli	芥兰肉
+Pork w. Mixed Veg	什菜肉
+Orange Flavor Chicken	陈皮鸡
+Roast Pork w. Mixed Vegs.	什菜叉烧
+Boneless Ribs	无骨排
+Roast Pork Chow Mein	叉烧炒面
+Shrimp w. Chinese Veg.	白菜虾
+Curry Shrimp w. Onion	咖喱虾
+Steamed Dumplings	水饺
+Fried Dumplings	锅贴
+Chop Suey	什碎
+Sweet Sour	甜酸
+Egg Foo Young	芙蓉蛋
+Mei Fun	米粉
+Veg	菜
+Seafood	海鲜
+Pork	猪
+Special Combination Plates	特色套餐
+Chef's Specialties/Recommended	主厨推荐
+Noodles	面条
+Special Diet Dishes	特色减肥餐
+Lunch Specials	午餐特供
+Appetizers	头台
+Soup	汤
+Fried Rice	炒饭
+Roast Pork Egg Roll	叉烧卷
+Shrimp Egg Roll	虾卷
+Chinese Donuts	炸包
+Fried Chicken Wing	炸鸡翅
+Fried Pork Wonton	炸云吞
+Crab Rangoon	蟹角
+Beef Teriyaki Stick	牛串
+Chicken Teriyak Stick	鸡串
+BBQ Spare Ribs	烧烤排骨
+Pu Pu Platter	宝宝盘
+Hot & Sour Soup	酸辣汤
+Chicken Rice Soup	鸡饭汤
+Noodle Soup	面汤
+Mixed Wonton Egg Drop Soup	云吞蛋花汤
+Bean Curd w. Veg Soup	豆腐菜汤
+House Special Soup	本楼汤
+Roast Pork Chop Suey	叉烧什碎
+Chicken Chop Suey	鸡什碎
+Beef Chop Suey	牛什碎
+Shrimp Chop Suey	虾什碎
+Veg Chop Suey	菜什碎
+House Special Chop Suey	本楼什碎
+Sweet Sour Pork	甜酸肉
+Sweet Sour Chicken	甜酸鸡
+Sweet Sour Shrimp	甜酸虾
+Sweet Sour Delight	甜酸三样
+Veg Mein Fun	菜米粉
+Singapore Mein Fun	星洲米粉
+House Special Mein Fun	本楼米粉
+Sauteed Snow Peas & Broccoli	芥兰雪豆
+Bean Curd w. Family Style	家常豆腐
+Moo Shu Veg	木须菜
+Ma Po Tofu	麻婆豆腐
+Chicken w. Mix Veg	什菜鸡
+Diced Chicken w. Cashew Nuts	腰果鸡丁
+Curry Chicken w. Onions	咖喱鸡
+Moo Shu Chicken	木须鸡
+Chicken w. Black Bean Sauce	豆豉鸡
+Pepper Steak w. Onions	青椒牛
+Beef w. Chinese Veg	白菜牛
+Beef w. Mushrooms	蘑菇牛
+Beef w. Oyster Sauce	蚝油牛
+Hot & Spicy Shredded Beef	干烧牛
+Moo Shu Beef	木须牛
+Beef w. Black Bean Sauce	豆豉牛
+Shrimp w. Chinese Veg	白菜虾
+Moo Shu Baby Shrimp	木须小虾
+Shrimp w. Black Bean Sauce	豆豉虾
+Hunan Pork	湖南肉
+Szechuan Pork	四川肉
+Moo Shu Pork	木须肉
+Double Cooked Pork	回锅肉
+Szechuan Delight	四川三样
+Pan Fried Noodles w. Seafood	海鲜两面黄
+
+Chicken	鸡
+Fire Cracker Chicken	辣子鸡
+Tangerine Chicken	陈皮鸡
+Special Chili Cold Chicken	口水鸡
+I Don'T Know Chicken	怪味鸡
+War Sue Gai	锅烧鸡
+Chicken Katsu	炸鸡排
+Basil Leaves w. Chicken	九层塔鸡
+Princess Chicken	干烹鸡
+Bourbon Chicken	棒棒鸡
+Roast Duck	烤鸭
+Teriyaki Chicken	照烧鸡
+Multi Taste Chicken	三味鸡
+Honey Chicken	蜜汁鸡
+Chicken Satay	沙爹鸡
+Mandarin Chicken	京酱鸡
+Moo Goo Gai Pan	蘑菇鸡片
+Chicken Teriyaki	鸡串
+Sweet & Sour Chicken	甜酸鸡
+Chicken w. Broccoli	芥兰鸡
+Chicken w. Chinese Veg	白菜鸡
+Chicken w. Mushrooms	蘑菇鸡
+Chicken w. Snow Peas	雪豆鸡
+Chicken w. Cashew Nuts	腰果鸡
+Curry Chicken w. Onion	咖喱鸡
+Chicken w. Garlic Sauce	鱼香鸡
+Hunan Chicken	湖南鸡
+Kung Pao Chicken Ding	宫保鸡丁
+Hot & Spicy Chicken	干烧鸡
+Szechuan Chicken	四川鸡
+Chicken w. Mixed Veg	什菜鸡
+Black Pepper Chicken	黑椒鸡
+Peanut Chicken	花生鸡
+General Tso's Chicken	左宗鸡
+Sesame Chicken	芝麻鸡
+Orange Chicken	陈皮鸡
+Lemon Chicken	柠檬鸡
+Kung Pao Chicken	宫保鸡
+Chicken w. Mix Veg	什菜鸡
+Diced Chicken w. Cashew Nuts	腰果鸡丁
+Curry Chicken w. Onions	咖喱鸡
+Chicken w. Black Bean Sauce	豆豉鸡
+一、参考翻译
+Cook Style	做法
+w. Garlic Sauce	鱼香
+Wok / Dried Pot / Hot Pot	干锅
+Hibachi	铁板
+Singapore	星洲
+Hot Braised	干烧
+Stewed	红烧
+Subgum / Mixed	什锦
+Black Bean Sauce	豆豉
+Oyster Sauce	蚝油
+Hot & Spicy	干烧
+Szechuan	四川
+Hunan	湖南
+Sauteed	炒
+Cantonese	广式
+Fried	炸
+Mixed Veg	什菜
+Clay Pot	砂锅
+House	本楼
+Half	半
+Teriyaki	日本/照烧
+Extra	加
+Hot Oil	辣油
+General Tso’s	左宗
+Crispy	脆皮
+Fried	炸
+Yangzhou	扬州
+Steamed	水煮
+
+
+Pork	肉
+Minced Pork	肉末
+Shredded Pork	肉丝
+Sweet & Sour Pork	甜酸肉
+Pork w. Garlic Sauce	鱼香肉
+Pork w. Chinese Veg	白菜肉
+Roast Pork w. Garlic Sauce	鱼香叉烧
+Pork w. Broccoli	芥兰肉
+Pork w. Mixed Veg	什菜肉
+Hunan Pork	湖南肉
+Szechuan Pork	四川肉
+Moo Shu Pork	木须肉
+Double Cooked Pork	回锅肉
+	
+Roast Pork	叉烧
+Roast Pork w. Broccoli	芥兰叉烧
+Roast Pork w. Mushrooms	蘑菇叉烧
+Roast Pork w. Snow Peas	雪豆叉烧
+Roast Pork w. Chinese Veg	白菜叉烧
+Hunan Roast Pork	湖南叉烧
+Szechuan Roast Pork	四川叉烧
+Roast Pork w. Mixed Vegs	什菜叉烧
+Beef	牛
+Mandarin Beef	京酱牛
+Beef Negimaki	牛肉葱卷
+Beef w. Broccoli	芥兰牛
+Beef w. Chinese Veg	白菜牛
+Beef w. Mushroom	蘑菇牛
+Beef w. Snow Peas	雪豆牛
+Pepper Steak w. Onion	青椒牛
+Hot & Spicy Beef	干烧牛
+Beef w. Garlic Sauce	鱼香牛
+Hunan Beef	湖南牛
+Szechuan Beef	四川牛
+Beef w. Mixed Veg	什菜牛
+Sesame Beef	芝麻牛
+Orange Flavor Beef	陈皮牛
+Mongolian Beef	蒙古牛
+Pepper Steak	青椒牛
+Beef w. Mushrooms	蘑菇牛
+Beef w. Oyster Sauce	蚝油牛
+Hot & Spicy Shredded Beef	干烧牛
+Beef w. Black Bean Sauce	豆豉牛
+
+Seafood	海鲜
+Salmon	三文鱼
+Krab Stick	蟹棒
+Escolar / White Tuna	白金枪鱼
+Bamboo Flounder Fish	竹塔鱼
+Mussels	青口
+Kani	蟹柳
+Unagi	鳗鱼
+Tobiko	飞鱼籽
+Crawfish	小龙虾
+Snow Crab	雪蟹
+Scallops w. Garlic Sauce	鱼香干贝
+Scallops w. Broccoli	芥兰干贝
+Velvet Shrimp / Tung Ting Shrimp	洞庭虾
+Garlic Shrimp	鱼香虾
+Fried Jumbo Shrimps	炸大虾
+Coconut Shrimp	椰子虾
+Sweet & Sour Shrimp	甜酸虾
+Shrimp w. Broccoli	芥兰虾
+Shrimp w. Lobster Sauce	虾龙糊
+Shrimp w. Mushroom	蘑菇虾
+Shrimp w. Snow Peas	雪豆虾
+Shrimp w. Cashew Nuts	腰果虾
+Shrimp w. Garlic Sauce	鱼香虾
+Kung Po Shrimp	宫保虾
+Szechuan Shrimp	四川虾
+Hunan Shrimp	湖南虾
+Curry Shrimp w. Onions	咖喱虾
+Shrimp w. Mixed Veg	什菜虾
+Hot & Spicy Shrimp	干烧虾
+Sesame Shrimp	芝麻虾
+Kung Pao Shrimp	宫保虾
+Shrimp w. Chinese Veg	白菜虾
+Curry Shrimp w. Onion	咖喱虾
+Shrimp w. Black Bean Sauce	豆豉虾
+Baby Shrimp	小虾
+Jumbo Shrimp	大虾
+Flounder	比目鱼
+Tuna	金枪鱼
+Fried Shrimp Basket	炸虾篮子
+Veg/Vegetable	菜
+Broccoli	芥兰
+Avocado	牛油果
+Seaweed	海草
+Vegetable Deluxe	素什锦
+Buddhist Delight	罗汉斋
+Sour Pickle	酸黄瓜
+String Beans	四季豆
+Kimchee	泡菜
+Pickled Cucumber	腌黄瓜
+Jalapeno	墨西哥椒/墨椒
+Basil	罗勒/九层塔
+Black Fungus/Black Wood Ear	黑木耳
+Woodear MS	木耳
+Diet Menu	健康餐
+Chinese Vegetable	白菜
+String Bean	四季豆
+Bean Sprouts	豆芽
+Chinese Bok Choy	小白菜
+Coleslaw / Cole Slaw	沙拉
+Okra	秋葵
+Zucchini	水瓜/南瓜
+Sweet Potato	红薯
+Vegetable Delight	素什锦
+Four Seasons	炒四季
+Sauteed Broccoli	炒芥兰
+Broccoli w. Garlic Sauce	鱼香芥兰
+Mixed Veg w. Garlic Sauce	鱼香什菜
+Tofu Sticks	腐竹
+Tofu Skin	豆腐皮
+Special Dry Tofu	香干
+Bean Curd	豆腐
+Szechuan Bean Curd	四川豆腐
+Bean Curd w. Garlic Sauce	鱼香豆腐
+General Tso's Tofu	左宗豆腐
+Sesame Tofu	芝麻豆腐
+Orange Tofu	陈皮豆腐
+Bean Curd w. Family Style	家常豆腐
+Ma Po Tofu	麻婆豆腐
+Ginger	姜
+Green Onion/Scallion	青葱
+Spinach	菠菜
+Water Spinach	空心菜
+Pumpkin	南瓜
+Garlic	蒜
+Onion	洋葱
+Bell Pepper	青红椒
+Carrot & Peas	青红豆
+Bamboo Shoot	笋
+Asparagus	芦笋
+Cucumber	黄瓜
+Potato	土豆
+Tomato	西红柿
+Eggplant	茄子
+Waterchest	马蹄
+Celery	芹菜
+String Bean	四季豆
+Corn	玉米
+Enoki	金针菇
+
+
+
+Nut	坚果
+Walnut	核桃
+Sesame	芝麻
+Cashew	腰果
+Peanut	花生
+Almond	杏仁
+
+
+Special	特惠
+Triple Delight	炒三样
+Imperial Egg Foo Young	御园蓉蛋
+Stewed Meatball	红烧狮子头
+Triple Ground Treasure	地三鲜
+Tiger Skin Jalapeno	虎皮辣椒
+Fried Twist Crullers	油条
+Four Season	炒四季
+Spare Rib Tips	排骨尾
+Chicken & Shrimp w. Cashew Nuts	腰果双丁
+Dragon & Phoenix	龙凤配
+Sam Get Dai	三及第
+Sweet & Sour Triple Delight	甜酸三样
+Double Delight w. Garlic Sauce	鱼香两样
+Hunan Triple Delight	湖南三样
+Szechuan Triple Delight	四川三样
+Scallop & Beef w. Broccoli	鱼香干贝牛
+Seafood Delight	海鲜大会
+Happy Family	全家福
+Special Combination Plates	特色套餐
+Chef's Specialties	主厨推荐
+Lunch Specials	午餐特惠
+Szechuan Delight	四川三样
+Dinner Special	晚餐
+
+
+Rare	一分熟
+Medium Rare	三分熟
+Medium	五分熟
+Medium Well	七分熟
+Well Done	全熟
+
+Appetizer	头台
+Veggie Egg Roll	菜卷
+Krab Rangoon/Crab Rangoon	蟹角
+Gyoza	饺子
+Shumai	烧卖
+Sweet Chinese Donut	炸甜包
+Edamame	毛豆
+Pot Sticker	锅贴
+Fried Dumplings	锅贴
+Lettuce Wrap	生菜包
+Spring Roll	上海卷
+Spare Ribs	排骨
+Boneless Spare Ribs	无骨排
+Chicken Finger	鸡爪
+Chicken Tender	鸡柳
+Pork Egg Roll	叉烧卷
+Egg Roll	春卷
+Hush Puppies	炸玉米球
+Shrimp Spring Roll	虾卷
+French Fries	薯条
+Cheese Wonton	芝士云吞
+Fried Wonton	炸云吞
+Chicken Nuggets	鸡块
+Steamed Dumpling	水饺
+Bo Bo Platter/Pu Pu Platter	宝宝盘
+Roast Pork Egg Roll	叉烧卷
+Shrimp Egg Roll	虾卷
+Chinese Donuts	炸包
+Beef Teriyaki Stick	牛串
+Chicken Teriyaki Stick	鸡串
+Combo	组合
+Other	其他
+Side Order	配菜
+Entree	主食
+Poboy	三明治
+Get Your Hands Dirty	手抓海鲜
+Pan Fried Noodle	两面黄
+Hamburger	汉堡
+Hawaii Five O	夏威夷五样
+Crispy Noodle / Fried Noodles	面干
+Fortune Cookies	签语饼
+Shrimp Toast	虾吐司
+White Rice	白饭
+Brown Rice	黄饭
+Green Plantains	青香蕉
+Fried Plantain / Tostone	炸香蕉
+Skewer	串
+Pt	小
+Qt	大
+Pan Fried Noodles w. Seafood	海鲜两面黄
+Dessert	甜品
+Dim Sum	点心
+Cheese Cake	芝士蛋糕
+Chocolate	巧克力
+Cream	奶油
+Egg	蛋
+Lemon Grass	香茅
+Kimchi	泡菜
+Poke Bowl	波奇碗
+White Meat	白肉
+Tiramisu	提拉米苏
+
+
+Soup	汤
+Miso Soup	味噌汤
+Green Salad	蔬菜沙拉
+Tom Yun Soup	冬阴功汤
+Sizzling Rice Soup	锅巴汤
+Vegetable Soup	什菜汤
+Yat Gaw Mein	伊面汤
+Wonton Soup	云吞汤
+Egg Drop Soup	蛋花汤
+Hot & Sour Soup	酸辣汤
+Chicken Noodle Soup	鸡面汤
+Wonton Egg Drop Mix	云吞蛋花汤
+Chicken Rice Soup	鸡饭汤
+Bean Curd Veg Soup	蔬菜豆腐汤
+House Wonton Soup	本楼云吞汤
+Seafood Soup	海鲜汤
+Udon Soup	乌冬汤
+Noodle Soup	面汤
+House Special Soup	本楼汤
+Salad	沙拉
+Egg Foo Young	蓉蛋
+Roast Pork Egg Foo Young	叉烧蓉蛋
+Chicken Egg Foo Young	鸡蓉蛋
+Mushroom Egg Foo Young	蘑菇蓉蛋
+Veg Egg Foo Young	菜蓉蛋
+Beef Egg Foo Young	牛蓉蛋
+Shrimp Egg Foo Young	虾蓉蛋
+House Special Egg Foo Young	本楼蓉蛋
+
+Moo Shu	木须
+Moo Shu Mixed Veg	木须什菜
+Moo Shu Pork	木须叉烧
+Moo Shu Chicken	木须鸡
+Moo Shu Beef	木须牛
+Moo Shu Shrimp	木须虾
+
+
+
+
+Sweet & Sour	甜酸
+Sweet Sour Pork	甜酸肉
+Sweet Sour Chicken	甜酸鸡
+Sweet Sour Shrimp	甜酸虾
+Sweet Sour Delight	甜酸三样
+Pad Thai	泰国面
+Pad Thai Noodle	泰式炒面
+Pad See-U Noodles	泰式炒河粉
+Drunken Noodle	醉面
+Panang Curry	红咖喱
+Massaman Curry	黄咖喱
+Green Curry	绿咖喱
+
+
+
+Special Diet Dishes	健康餐
+Steamed	水煮
+Steamed Mixed Veg	水煮什菜
+Steamed Bean Curd w. Mixed Veg	水煮什菜豆腐
+Steamed Chicken w. Mixed Veg	水煮什菜鸡
+Steamed Shrimp w. Mixed Veg	水煮什菜虾
+Steamed Triple Delight	水煮三样
+Lo Mein	捞面
+Veg Lo Mein	菜捞面
+Roast Pork Lo Mein	叉烧捞面
+Chicken Lo Mein	鸡捞面
+Shrimp Lo Mein	虾捞面
+Beef Lo Mein	牛捞面
+House Lo Mein	本楼捞面
+Seafood Combo Lo Mein	海鲜捞面
+
+
+Fried Rice	炒饭
+Plain Fried Rice	净炒饭
+Roast Pork Fried Rice	叉烧炒饭
+Chicken Fried Rice	鸡炒饭
+Veg Fried Rice	菜炒饭
+Beef Fried Rice	牛炒饭
+Shrimp Fried Rice	虾炒饭
+Young Chow Fried Rice	扬州炒饭
+House Special Fried Rice	本楼炒饭
+Chow Suey	什碎
+Roast Pork Chop Suey	叉烧什碎
+Chicken Chop Suey	鸡什碎
+Beef Chop Suey	牛什碎
+Shrimp Chop Suey	虾什碎
+Veg Chop Suey	菜什碎
+House Special Chop Suey	本楼什碎
+
+
+Mei Fun/Mein Fun/Rice Noodle/Angel’s Hair	米粉
+Chow Mei Fun	炒米粉
+Veg Mei Fun	菜米粉
+Roast Pork Mei Fun	叉烧米粉
+Chicken Mei Fun	鸡米粉
+Shrimp Mei Fun	虾米粉
+Beef Mei Fun	牛米粉
+House Mei Fun	本楼米粉
+Singapore Mei Fun	星洲米粉
+Seafood Combo Mei Fun	海鲜米粉
+Japanese	日式
+Yakisoba	炒荞麦面
+Hamachi Kama	烤鱼下巴
+Kobe Beef	神户牛肉
+Ramen	拉面
+Stir Fried Udon/ Yaki Udon	炒乌冬
+Udon	乌冬
+Soba	荞麦面
+Bento Box	便当盒
+Tonkotsu	豚骨
+Char Siu	叉烧
+Karaage	炸鸡
+
+Chow Mein	炒面
+House Special Chow Mein	本楼炒面
+Chicken Chow Mein	鸡炒面
+Pork Chow Mein	肉炒面
+Veg Chow Mein	菜炒面
+Beef Chow Mein	牛炒面
+Shrimp Chow Mein	虾炒面
+Roast Pork Chow Mein	叉烧炒面
+
+
+Wing	鸡翅
+Fried Chicken Wings	炸鸡翅
+Fried Buffalo Wings	水牛鸡翅
+Chicken Wings w. Garlic Sauce	鱼香鸡翅
+Honey Chicken Wings	蜜汁鸡翅
+BBQ Chicken Wings	烤鸡翅
+Sesame Chicken Wings	芝麻鸡翅
+General Tso's Chicken Wings	左宗鸡翅
+Hunan Chicken Wings	湖南鸡翅
+Szechuan Chicken Wings	四川鸡翅
+Sweet & Sour Chicken Wings	甜酸鸡翅
+Salt Pepper Chicken Wings	椒盐鸡翅
+Curry Chicken Wings	咖喱鸡翅
+Orange Chicken Wings	陈皮鸡翅
+All Drum	全翅根
+All Flat	全翅尖
+
+Lemonade	柠檬水
+Milk Tea	奶茶
+Boba	珍珠
+Slush	冰沙
+Smoothie	奶昔
+Jelly	果冻
+Ice	冰
+Tea	茶
+Unsweet	不甜
+Taro	芋头
+Coffee	咖啡
+
+
+Fruit	水果
+Strawberry	草莓
+Grape	葡萄
+Mango	芒果
+Blue Berry	蓝莓
+Passion Fruit	百香果
+Dragon Fruit	火龙果
+Pear	梨
+Apple	苹果
+Pineapple	菠萝
+Watermelon	西瓜
+Banana	香蕉
+Avocado	牛油果/鳄梨
+Cherry	樱桃
+Lemon	柠檬
+Banana	香蕉
+Coconut	椰子
+Grapefruit	柚子
+
+
+
+
+
+
+
+
+
+Sauce	酱
+Duck Sauce	酸梅酱
+Hoisin Sauce	海鲜酱
+Sesame Sauce	芝麻酱
+Hunan Sauce	湖南汁
+Szechuan Sauce	四川汁
+Ranch	牧场酱
+Soy Sauce	酱油
+Seasoning	调料
+Mayo	蛋黄酱
+Cheese	芝士
+Cajun	卡真
+Blue Cheese	蓝芝士
+Buffalo	水牛
+Lemon Pepper	柠檬胡椒
+Ponzu Sauce	柚子酱
+Mustard	芥末
+Curry	咖喱
+Ketchup	番茄酱
+Brown Sauce	棕酱
+White Sauce	白酱
+Hot Sauce	辣酱
+BBQ Sauce	烧烤酱
+Sauce on the Side	酱分开
+General Tso Sauce	左宗汁
+Teriyaki Sauce	照烧汁
+Black Pepper Sauce	黑椒汁
+Honey	蜜汁
+Garlic Sauce	鱼香汁
+Sriracha	是拉差酱
+
+
+Flavor	味
+Salt	盐
+Sugar	糖
+MSG	味精
+Black Pepper	黑椒
+Mild	微辣
+Medium Spicy	中辣
+Spicy	辣
+Extra Spicy	大辣
+
+
+
